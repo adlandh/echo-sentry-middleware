@@ -1,7 +1,7 @@
 # Repository Guide
 
 ## Scope
-- This is one root Go package, module `github.com/adlandh/echo-sentry-middleware/v2`, targeting Go 1.25 and Echo v5.
+- This is one root Go package, module `github.com/adlandh/echo-sentry-middleware/v2`, targeting Go 1.26 and Echo v5.
 - `middleware.go` owns request lifecycle and capture policy; `helpers.go` normalizes and truncates Sentry tags to 200 bytes without splitting UTF-8.
 - There is no code generation, build step, external service, or integration-test setup.
 
